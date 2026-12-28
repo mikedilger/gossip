@@ -23,44 +23,30 @@ use super::widgets::list_entry::OUTER_MARGIN_RIGHT;
 const CONTINUE_BTN_TEXT: &str = "Continue \u{25b6}";
 const BACK_BTN_TEXT: &str = "\u{25c0} Go Back";
 
-// Last updated: 2025-03-17
-static DEFAULT_RELAYS: [&str; 36] = [
+// Last updated: 2026-12-28
+static DEFAULT_RELAYS: [&str; 22] = [
     "wss://nostr.mom/",
-    "wss://e.nos.lol/",
     "wss://relay.primal.net/",
-    "wss://a.nos.lol/",
     "wss://relay.nos.social/",
-    "wss://nostrue.com/",
     "wss://nostr.einundzwanzig.space/",
     "wss://bitcoiner.social/",
     "wss://nos.lol/",
-    "wss://relay.nostr.band/",
     "wss://offchain.pub/",
     "wss://relay.damus.io/",
     "wss://relay.fountain.fm/",
-    "wss://nostr.cercatrova.me/",
     "wss://nostr.oxtr.dev/",
     "wss://relay.nostr.wirednet.jp/",
     "wss://nostr.data.haus/",
     "wss://freelay.sovbit.host/",
-    "wss://bostr.bitcointxoko.com/",
     "wss://relay.notoshi.win/",
     "wss://relay.coinos.io/",
     "wss://relay.siamstr.com/",
-    "wss://nostr.gleeze.com/",
-    "wss://relay.exit.pub/",
-    "wss://nostr-pub.wellorder.net/",
-    "wss://nostr.swiss-enigma.ch/",
-    "wss://relay.lumina.rocks/",
     "wss://nostr-01.yakihonne.com/",
     "wss://nostr-02.yakihonne.com/",
-    "wss://nostr-verified.wellorder.net/",
-    "wss://kitchen.zap.cooking/",
-    "wss://relay.artx.market/",
-    "wss://orangepiller.org/",
     "wss://relay.nostr.net/",
     "wss://nostr.azzamo.net/",
     "wss://wheat.happytavern.co/",
+    "wss://relay.nostrcheck.me/",
 ];
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
